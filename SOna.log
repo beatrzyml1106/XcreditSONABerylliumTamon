@@ -1,0 +1,334 @@
+2025-08-05 22:56:46.054 [info] [main] Log level: Info
+2025-08-05 22:56:46.054 [info] [main] Validating found git in: "/usr/bin/git"
+2025-08-05 22:56:46.075 [info] [main] Using git "2.39.5 (Apple Git-154)" from "/usr/bin/git"
+2025-08-05 22:56:46.075 [info] [Model][doInitialScan] Initial repository scan started
+2025-08-05 22:56:46.076 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-08-05 22:58:43.364 [info] > git clone https://github.com/beatrzyml1106/CS3_1stQtrPortfolio.git /Users/batamon04ndgm63.edu.ph/Documents/CS3/CS3_1stQtrPortfolio --progress --recursive [1878ms]
+2025-08-05 22:58:43.365 [info] Cloning into '/Users/batamon04ndgm63.edu.ph/Documents/CS3/CS3_1stQtrPortfolio'...
+remote: Enumerating objects: 104, done.        
+remote: Counting objects:   7% (1/14)        
+remote: Counting objects:  14% (2/14)        
+remote: Counting objects:  21% (3/14)        
+remote: Counting objects:  28% (4/14)        
+remote: Counting objects:  35% (5/14)        
+remote: Counting objects:  42% (6/14)        
+remote: Counting objects:  50% (7/14)        
+remote: Counting objects:  57% (8/14)        
+remote: Counting objects:  64% (9/14)        
+remote: Counting objects:  71% (10/14)        
+remote: Counting objects:  78% (11/14)        
+remote: Counting objects:  85% (12/14)        
+remote: Counting objects:  92% (13/14)        
+remote: Counting objects: 100% (14/14)        
+remote: Counting objects: 100% (14/14), done.        
+remote: Compressing objects:   8% (1/12)        
+remote: Compressing objects:  16% (2/12)        
+remote: Compressing objects:  25% (3/12)        
+remote: Compressing objects:  33% (4/12)        
+remote: Compressing objects:  41% (5/12)        
+remote: Compressing objects:  50% (6/12)        
+remote: Compressing objects:  58% (7/12)        
+remote: Compressing objects:  66% (8/12)        
+remote: Compressing objects:  75% (9/12)        
+remote: Compressing objects:  83% (10/12)        
+remote: Compressing objects:  91% (11/12)        
+remote: Compressing objects: 100% (12/12)        
+remote: Compressing objects: 100% (12/12), done.        
+Receiving objects:   0% (1/104)
+Receiving objects:   1% (2/104)
+Receiving objects:   2% (3/104)
+Receiving objects:   3% (4/104)
+Receiving objects:   4% (5/104)
+Receiving objects:   5% (6/104)
+Receiving objects:   6% (7/104)
+Receiving objects:   7% (8/104)
+Receiving objects:   8% (9/104)
+Receiving objects:   9% (10/104)
+Receiving objects:  10% (11/104)
+Receiving objects:  11% (12/104)
+Receiving objects:  12% (13/104)
+Receiving objects:  13% (14/104)
+Receiving objects:  14% (15/104)
+Receiving objects:  15% (16/104)
+Receiving objects:  16% (17/104)
+Receiving objects:  17% (18/104)
+Receiving objects:  18% (19/104)
+Receiving objects:  19% (20/104)
+Receiving objects:  20% (21/104)
+Receiving objects:  21% (22/104)
+Receiving objects:  22% (23/104)
+Receiving objects:  23% (24/104)
+Receiving objects:  24% (25/104)
+Receiving objects:  25% (26/104)
+Receiving objects:  26% (28/104)
+Receiving objects:  27% (29/104)
+Receiving objects:  28% (30/104)
+Receiving objects:  29% (31/104)
+Receiving objects:  30% (32/104)
+Receiving objects:  31% (33/104)
+Receiving objects:  32% (34/104)
+Receiving objects:  33% (35/104)
+Receiving objects:  34% (36/104)
+Receiving objects:  35% (37/104)
+Receiving objects:  36% (38/104)
+Receiving objects:  37% (39/104)
+Receiving objects:  38% (40/104)
+Receiving objects:  39% (41/104)
+Receiving objects:  40% (42/104)
+Receiving objects:  41% (43/104)
+Receiving objects:  42% (44/104)
+Receiving objects:  43% (45/104)
+Receiving objects:  44% (46/104)
+Receiving objects:  45% (47/104)
+Receiving objects:  46% (48/104)
+Receiving objects:  47% (49/104)
+Receiving objects:  48% (50/104)
+Receiving objects:  49% (51/104)
+Receiving objects:  50% (52/104)
+Receiving objects:  51% (54/104)
+Receiving objects:  52% (55/104)
+Receiving objects:  53% (56/104)
+Receiving objects:  54% (57/104)
+Receiving objects:  55% (58/104)
+Receiving objects:  56% (59/104)
+Receiving objects:  57% (60/104)
+Receiving objects:  58% (61/104)
+Receiving objects:  59% (62/104)
+Receiving objects:  60% (63/104)
+Receiving objects:  61% (64/104)
+Receiving objects:  62% (65/104)
+remote: Total 104 (delta 9), reused 2 (delta 2), pack-reused 90 (from 2)        
+Receiving objects:  63% (66/104)
+Receiving objects:  64% (67/104)
+Receiving objects:  65% (68/104)
+Receiving objects:  66% (69/104)
+Receiving objects:  67% (70/104)
+Receiving objects:  68% (71/104)
+Receiving objects:  69% (72/104)
+Receiving objects:  70% (73/104)
+Receiving objects:  71% (74/104)
+Receiving objects:  72% (75/104)
+Receiving objects:  73% (76/104)
+Receiving objects:  74% (77/104)
+Receiving objects:  75% (78/104)
+Receiving objects:  76% (80/104)
+Receiving objects:  77% (81/104)
+Receiving objects:  78% (82/104)
+Receiving objects:  79% (83/104)
+Receiving objects:  80% (84/104)
+Receiving objects:  81% (85/104)
+Receiving objects:  82% (86/104)
+Receiving objects:  83% (87/104)
+Receiving objects:  84% (88/104)
+Receiving objects:  85% (89/104)
+Receiving objects:  86% (90/104)
+Receiving objects:  87% (91/104)
+Receiving objects:  88% (92/104)
+Receiving objects:  89% (93/104)
+Receiving objects:  90% (94/104)
+Receiving objects:  91% (95/104)
+Receiving objects:  92% (96/104)
+Receiving objects:  93% (97/104)
+Receiving objects:  94% (98/104)
+Receiving objects:  95% (99/104)
+Receiving objects:  96% (100/104)
+Receiving objects:  97% (101/104)
+Receiving objects:  98% (102/104)
+Receiving objects:  99% (103/104)
+Receiving objects: 100% (104/104)
+Receiving objects: 100% (104/104), 42.04 KiB | 683.00 KiB/s, done.
+Resolving deltas:   0% (0/38)
+Resolving deltas:   2% (1/38)
+Resolving deltas:   5% (2/38)
+Resolving deltas:   7% (3/38)
+Resolving deltas:  10% (4/38)
+Resolving deltas:  13% (5/38)
+Resolving deltas:  15% (6/38)
+Resolving deltas:  21% (8/38)
+Resolving deltas:  23% (9/38)
+Resolving deltas:  26% (10/38)
+Resolving deltas:  28% (11/38)
+Resolving deltas:  31% (12/38)
+Resolving deltas:  34% (13/38)
+Resolving deltas:  36% (14/38)
+Resolving deltas:  39% (15/38)
+Resolving deltas:  42% (16/38)
+Resolving deltas:  44% (17/38)
+Resolving deltas:  50% (19/38)
+Resolving deltas:  52% (20/38)
+Resolving deltas:  55% (21/38)
+Resolving deltas:  57% (22/38)
+Resolving deltas:  60% (23/38)
+Resolving deltas:  63% (24/38)
+Resolving deltas:  65% (25/38)
+Resolving deltas:  68% (26/38)
+Resolving deltas:  71% (27/38)
+Resolving deltas:  73% (28/38)
+Resolving deltas:  76% (29/38)
+Resolving deltas:  78% (30/38)
+Resolving deltas:  84% (32/38)
+Resolving deltas:  86% (33/38)
+Resolving deltas:  89% (34/38)
+Resolving deltas:  92% (35/38)
+Resolving deltas:  94% (36/38)
+Resolving deltas:  97% (37/38)
+Resolving deltas: 100% (38/38)
+Resolving deltas: 100% (38/38), done.
+2025-08-05 22:58:55.519 [info] [main] Log level: Info
+2025-08-05 22:58:55.520 [info] [main] Validating found git in: "/usr/bin/git"
+2025-08-05 22:58:55.778 [info] [main] Using git "2.39.5 (Apple Git-154)" from "/usr/bin/git"
+2025-08-05 22:58:55.778 [info] [Model][doInitialScan] Initial repository scan started
+2025-08-05 22:58:55.790 [info] > git rev-parse --show-toplevel [8ms]
+2025-08-05 22:58:55.798 [info] > git rev-parse --git-dir --git-common-dir [7ms]
+2025-08-05 22:58:55.803 [info] [Model][openRepository] Opened repository (path): /Users/batamon04ndgm63.edu.ph/Documents/CS3/CS3_1stQtrPortfolio
+2025-08-05 22:58:55.803 [info] [Model][openRepository] Opened repository (real path): /Users/batamon04ndgm63.edu.ph/Documents/CS3/CS3_1stQtrPortfolio
+2025-08-05 22:58:55.814 [info] > git rev-parse --show-toplevel [9ms]
+2025-08-05 22:58:55.815 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-08-05 22:58:55.816 [info] > git config --get commit.template [12ms]
+2025-08-05 22:58:55.818 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [10ms]
+2025-08-05 22:58:55.819 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/Users/batamon04ndgm63.edu.ph/Documents/CS3/CS3_1stQtrPortfolio/.git/refs/remotes/origin/main'
+2025-08-05 22:58:55.826 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-05 22:58:55.841 [info] > git status -z -uall [14ms]
+2025-08-05 22:58:55.842 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2025-08-05 22:58:55.866 [info] > git config --get commit.template [8ms]
+2025-08-05 22:58:55.866 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [11ms]
+2025-08-05 22:58:55.873 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [15ms]
+2025-08-05 22:58:55.873 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/Users/batamon04ndgm63.edu.ph/Documents/CS3/CS3_1stQtrPortfolio/.git/refs/remotes/origin/main'
+2025-08-05 22:58:55.874 [info] > git config --get --local branch.main.vscode-merge-base [7ms]
+2025-08-05 22:58:55.874 [warning] [Git][config] git config failed: Failed to execute git
+2025-08-05 22:58:55.880 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-05 22:58:55.882 [info] > git reflog main --grep-reflog=branch: Created from *. [8ms]
+2025-08-05 22:58:55.902 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [21ms]
+2025-08-05 22:58:55.906 [info] > git status -z -uall [26ms]
+2025-08-05 22:58:55.909 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [27ms]
+2025-08-05 22:58:55.920 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/origin/main refs/remotes/origin/main [10ms]
+2025-08-05 22:58:55.927 [info] > git config --add --local branch.main.vscode-merge-base origin/main [6ms]
+2025-08-05 22:58:55.935 [info] > git config --get commit.template [7ms]
+2025-08-05 22:58:55.936 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [8ms]
+2025-08-05 22:58:55.936 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/Users/batamon04ndgm63.edu.ph/Documents/CS3/CS3_1stQtrPortfolio/.git/refs/remotes/origin/main'
+2025-08-05 22:58:55.943 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-05 22:58:55.950 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2025-08-05 22:58:55.955 [info] > git status -z -uall [12ms]
+2025-08-05 22:58:55.965 [info] > git merge-base refs/heads/main refs/remotes/origin/main [9ms]
+2025-08-05 22:58:55.965 [info] > git merge-base refs/heads/main refs/remotes/origin/main [8ms]
+2025-08-05 22:58:55.973 [info] > git diff --name-status -z --diff-filter=ADMR 7467f9810084a1ca33378ea12ffac9faf79a5c28...refs/remotes/origin/main [7ms]
+2025-08-05 22:58:55.974 [info] > git diff --name-status -z --diff-filter=ADMR 7467f9810084a1ca33378ea12ffac9faf79a5c28...refs/remotes/origin/main [9ms]
+2025-08-05 22:58:56.330 [info] > git check-ignore -v -z --stdin [17ms]
+2025-08-05 22:58:57.034 [info] > git config --get commit.template [10ms]
+2025-08-05 22:58:57.035 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [10ms]
+2025-08-05 22:58:57.035 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/Users/batamon04ndgm63.edu.ph/Documents/CS3/CS3_1stQtrPortfolio/.git/refs/remotes/origin/main'
+2025-08-05 22:58:57.043 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-05 22:58:57.052 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2025-08-05 22:58:57.052 [info] > git status -z -uall [8ms]
+2025-08-05 22:58:57.865 [info] > git ls-files --stage -- index.html [15ms]
+2025-08-05 22:58:57.867 [info] > git show --textconv :index.html [18ms]
+2025-08-05 22:58:57.875 [info] > git cat-file -s 5df269f829c0bdc97b2ab96c1b30928a9c06111f [10ms]
+2025-08-05 22:58:59.429 [info] > git check-ignore -v -z --stdin [21ms]
+2025-08-05 23:00:41.859 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [64ms]
+2025-08-05 23:00:53.269 [info] > git ls-files --stage -- README.md [32ms]
+2025-08-05 23:00:53.271 [info] > git show --textconv :README.md [37ms]
+2025-08-05 23:00:53.288 [info] > git cat-file -s 9b30415703173876bdf44e7f127c8504d19e376d [19ms]
+2025-08-05 23:03:38.941 [info] [main] Log level: Info
+2025-08-05 23:03:38.942 [info] [main] Validating found git in: "/usr/bin/git"
+2025-08-05 23:03:39.097 [info] [main] Using git "2.39.5 (Apple Git-154)" from "/usr/bin/git"
+2025-08-05 23:03:39.097 [info] [Model][doInitialScan] Initial repository scan started
+2025-08-05 23:03:39.203 [info] > git rev-parse --show-toplevel [102ms]
+2025-08-05 23:03:39.203 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-05 23:03:39.204 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-08-05 23:04:00.924 [info] > git rev-parse --show-toplevel [15ms]
+2025-08-05 23:04:00.925 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-05 23:11:01.854 [info] > git rev-parse --show-toplevel [63ms]
+2025-08-05 23:11:01.855 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-05 23:16:29.286 [info] > git rev-parse --show-toplevel [38ms]
+2025-08-05 23:16:29.287 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-05 23:18:42.884 [info] > git init -b main [52ms]
+2025-08-05 23:18:42.894 [info] > git rev-parse --show-toplevel [9ms]
+2025-08-05 23:18:42.901 [info] > git rev-parse --git-dir --git-common-dir [6ms]
+2025-08-05 23:18:42.907 [info] [Model][openRepository] Opened repository (path): /Users/batamon04ndgm63.edu.ph/Documents/SONA
+2025-08-05 23:18:42.907 [info] [Model][openRepository] Opened repository (real path): /Users/batamon04ndgm63.edu.ph/Documents/SONA
+2025-08-05 23:18:42.916 [info] [Git][getRemotes] No remotes found in the git config file
+2025-08-05 23:18:42.929 [info] > git config --get commit.template [18ms]
+2025-08-05 23:18:42.930 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [15ms]
+2025-08-05 23:18:42.930 [warning] [Git][getBranch] No such branch: main
+2025-08-05 23:18:42.943 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [11ms]
+2025-08-05 23:18:42.946 [info] > git status -z -uall [15ms]
+2025-08-05 23:18:42.953 [info] [Git][getRemotes] No remotes found in the git config file
+2025-08-05 23:18:42.959 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [10ms]
+2025-08-05 23:18:42.959 [warning] [Git][getBranch] No such branch: main
+2025-08-05 23:18:42.959 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2025-08-05 23:18:42.961 [info] > git config --get commit.template [9ms]
+2025-08-05 23:18:42.963 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [10ms]
+2025-08-05 23:18:42.963 [warning] [Git][getBranch] No such branch: main
+2025-08-05 23:18:42.972 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2025-08-05 23:18:42.972 [info] > git status -z -uall [9ms]
+2025-08-05 23:18:42.974 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [9ms]
+2025-08-05 23:18:42.974 [info] fatal: bad revision 'refs/heads/main'
+2025-08-05 23:18:42.974 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-08-05 23:18:43.482 [info] > git check-ignore -v -z --stdin [24ms]
+2025-08-05 23:18:57.481 [info] > git add -A -- . [19ms]
+2025-08-05 23:18:57.495 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [13ms]
+2025-08-05 23:18:57.495 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-08-05 23:18:57.504 [info] > git config --get-all user.name [8ms]
+2025-08-05 23:18:57.505 [info] [Git][getRemotes] No remotes found in the git config file
+2025-08-05 23:18:57.513 [info] > git config --get commit.template [8ms]
+2025-08-05 23:18:57.513 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [7ms]
+2025-08-05 23:18:57.513 [warning] [Git][getBranch] No such branch: main
+2025-08-05 23:18:57.522 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2025-08-05 23:18:57.522 [info] > git status -z -uall [8ms]
+2025-08-05 23:18:57.848 [info] > git show --textconv HEAD:XcreditSONABerylliumTamon.md [13ms]
+2025-08-05 23:18:57.850 [info] > git ls-files --stage -- XcreditSONABerylliumTamon.md [14ms]
+2025-08-05 23:18:57.850 [info] > git show --textconv :XcreditSONABerylliumTamon.md [15ms]
+2025-08-05 23:18:57.851 [info] > git ls-tree -l HEAD -- XcreditSONABerylliumTamon.md [14ms]
+2025-08-05 23:18:57.851 [info] fatal: Not a valid object name HEAD
+2025-08-05 23:18:57.860 [info] > git hash-object -t tree /dev/null [10ms]
+2025-08-05 23:18:57.860 [warning] [GitFileSystemProvider][readFile] File not found - git:/Users/batamon04ndgm63.edu.ph/Documents/SONA/XcreditSONABerylliumTamon.md.git?%7B%22path%22%3A%22%2FUsers%2Fbatamon04ndgm63.edu.ph%2FDocuments%2FSONA%2FXcreditSONABerylliumTamon.md%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-08-05 23:18:57.864 [info] > git hash-object -t tree /dev/null [13ms]
+2025-08-05 23:18:57.864 [warning] [GitFileSystemProvider][stat] File not found - git:/Users/batamon04ndgm63.edu.ph/Documents/SONA/XcreditSONABerylliumTamon.md.git?%7B%22path%22%3A%22%2FUsers%2Fbatamon04ndgm63.edu.ph%2FDocuments%2FSONA%2FXcreditSONABerylliumTamon.md%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-08-05 23:18:57.864 [info] > git cat-file -s ef91997b091875b23abce84013b56db5a4ae8bf3 [14ms]
+2025-08-05 23:18:58.598 [info] [Git][getRemotes] No remotes found in the git config file
+2025-08-05 23:18:58.614 [info] > git config --get commit.template [18ms]
+2025-08-05 23:18:58.615 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [17ms]
+2025-08-05 23:18:58.615 [warning] [Git][getBranch] No such branch: main
+2025-08-05 23:18:58.629 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2025-08-05 23:18:58.630 [info] > git status -z -uall [14ms]
+2025-08-05 23:18:58.703 [info] > git ls-files --stage -- XcreditSONABerylliumTamon.md [13ms]
+2025-08-05 23:18:58.716 [info] > git cat-file -s ef91997b091875b23abce84013b56db5a4ae8bf3 [12ms]
+2025-08-05 23:18:58.728 [info] > git show --textconv :XcreditSONABerylliumTamon.md [11ms]
+2025-08-05 23:19:33.552 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [25ms]
+2025-08-05 23:19:33.552 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-08-05 23:19:33.564 [info] > git config --get-all user.name [11ms]
+2025-08-05 23:19:33.565 [info] [Git][getRemotes] No remotes found in the git config file
+2025-08-05 23:19:33.574 [info] > git config --get commit.template [9ms]
+2025-08-05 23:19:33.575 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [9ms]
+2025-08-05 23:19:33.575 [warning] [Git][getBranch] No such branch: main
+2025-08-05 23:19:33.584 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2025-08-05 23:19:33.585 [info] > git status -z -uall [9ms]
